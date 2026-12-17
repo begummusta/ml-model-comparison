@@ -1,0 +1,6 @@
+Model,Accuracy,Precision,Recall,F1,CV (5-fold)
+Naive Bayes,0.921,0.923,0.857,0.889,0.928
+SVM,0.974,1.0,0.929,0.963,0.974
+KNN,0.956,0.974,0.905,0.938,0.965
+Random Forest,0.974,1.0,0.929,0.963,0.956
+Decision Tree,0.93,0.905,0.905,0.905,0.917

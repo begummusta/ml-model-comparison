@@ -1,0 +1,6 @@
+Model,MAE,RMSE,R2,CV R2 (5-fold)
+Linear Regression,0.522,0.708,0.629,0.588
+SVR,0.407,0.6,0.734,0.746
+KNN,0.454,0.654,0.684,0.691
+Random Forest,0.396,0.588,0.744,0.753
+Decision Tree,0.537,0.869,0.441,0.501
